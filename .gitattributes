@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Bytes must stay intact: their hashes are in the manifest.
+data/enriched/* -text
+data/onet_matches_v1.json -text

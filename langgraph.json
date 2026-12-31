@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agentic_ds": "./src/agentic_ds/orchestrator/studio.py:graph"
+  },
+  "env": ".env"
+}

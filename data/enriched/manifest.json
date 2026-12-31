@@ -1,0 +1,69 @@
+{
+ "name": "main_dataset_enriched",
+ "status": "public copy of the data locked on 2026-12-06",
+ "locked_date": "2026-12-06",
+ "approved_by": {
+  "point": "HC1",
+  "id": "HC1-015",
+  "decision": "revise",
+  "reason": "Approved with corrections, 10 features: relative_promotion_gap removed because it nearly copies YearsSinceLastPromotion (|r| 0.97); satisfaction_deficit_index removed because its name says deficit while its value is the mean satisfaction (reversed direction). All O*NET context accepted. (Translated from Indonesian.)"
+ },
+ "run": {
+  "thread": "08cc7af6",
+  "round": 1
+ },
+ "files": [
+  {
+   "path": "enriched.csv",
+   "sha256": "683cd5e3a1a7eeb7abe871993ab9a1dc53f04c960589d98d168c7fb845f3e1de",
+   "bytes": 266538,
+   "rows": 1470,
+   "columns": 37
+  },
+  {
+   "path": "feature_spec.json",
+   "sha256": "9626a6057e640a91840728c4d4c2cac162d54993f353f49ab2d0d0119fc13bbd",
+   "bytes": 4265,
+   "locked_sha256": "452e09c88f5a4bac06764331e3bd624c7e2116c4f2a17d3da86b7b29c8316433",
+   "change": "theory and reason texts replaced for publication; names, formulas, and columns unchanged"
+  },
+  {
+   "path": "external_context.json",
+   "sha256": "8660959e86dd92966548a1f669dada6b24d8d0dcbf5f86a001254ca737ea5217",
+   "bytes": 32414
+  }
+ ],
+ "derived_from": {
+  "preprocessed": {
+   "file": "preprocessed.csv",
+   "sha256": "1bd541a9805f1c79cf3693b034fadd8d268de5be1ae07a5ac5aa815a28f71fbc"
+  },
+  "matches": {
+   "file": "onet_matches_v1.json",
+   "sha256": "2575bea7b39beafade9a96b7afb5b90c8b4fe61abaa1974d0191137925a1d6d6"
+  }
+ },
+ "checks": {
+  "validation_affected_rows": 0,
+  "validation_issues": {},
+  "context_issues": {}
+ },
+ "history": [
+  {
+   "date": "2026-12-06",
+   "event": "locked by the orchestrator from raw data after HC1",
+   "hc_id": "HC1-015",
+   "thread": "08cc7af6"
+  }
+ ],
+ "derived_files": [
+  {
+   "path": "enriched_full.csv",
+   "sha256": "f6d7b8cc6219b0454166614e10f65c6a9f51b9d68ec6c893c3977b8c8344c957",
+   "bytes": 404868,
+   "rows": 1470,
+   "columns": 47,
+   "made_by": "scripts/build_enriched_full.py from enriched.csv and feature_spec.json, after the official run"
+  }
+ ]
+}

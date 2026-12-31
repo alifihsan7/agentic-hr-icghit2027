@@ -1,0 +1,60 @@
+{
+ "decided_by": "peneliti 2026-12-01 (usulan agen deepseek_round1; diganti: R&D|Healthcare Representative, R&D|Research Director)",
+ "matches": [
+  {
+   "department": "Human Resources",
+   "job_role": "Human Resources",
+   "code": "13-1071.00"
+  },
+  {
+   "department": "Human Resources",
+   "job_role": "Manager",
+   "code": "11-3121.00"
+  },
+  {
+   "department": "Research & Development",
+   "job_role": "Healthcare Representative",
+   "code": "41-4011.00"
+  },
+  {
+   "department": "Research & Development",
+   "job_role": "Laboratory Technician",
+   "code": "19-4021.00"
+  },
+  {
+   "department": "Research & Development",
+   "job_role": "Manager",
+   "code": "11-9121.00"
+  },
+  {
+   "department": "Research & Development",
+   "job_role": "Manufacturing Director",
+   "code": "11-3051.00"
+  },
+  {
+   "department": "Research & Development",
+   "job_role": "Research Director",
+   "code": "11-9121.00"
+  },
+  {
+   "department": "Research & Development",
+   "job_role": "Research Scientist",
+   "code": "19-1029.02"
+  },
+  {
+   "department": "Sales",
+   "job_role": "Manager",
+   "code": "11-2022.00"
+  },
+  {
+   "department": "Sales",
+   "job_role": "Sales Executive",
+   "code": "41-4011.00"
+  },
+  {
+   "department": "Sales",
+   "job_role": "Sales Representative",
+   "code": "41-4012.00"
+  }
+ ]
+}

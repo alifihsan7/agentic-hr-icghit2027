@@ -1,0 +1,132 @@
+[
+ {
+  "name": "pay_equity_role",
+  "formula": "MonthlyIncome / group_median(MonthlyIncome, JobRole)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "JobRole",
+   "MonthlyIncome"
+  ],
+  "uses_group_median": true,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "promotion_stagnation",
+  "formula": "YearsSinceLastPromotion / (YearsAtCompany + 1)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "YearsAtCompany",
+   "YearsSinceLastPromotion"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "overtime_low_balance",
+  "formula": "(OverTime == \"Yes\") & (WorkLifeBalance <= 2)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "OverTime",
+   "WorkLifeBalance"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "external_mobility_history",
+  "formula": "NumCompaniesWorked / (TotalWorkingYears + 1)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "NumCompaniesWorked",
+   "TotalWorkingYears"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "manager_tenure_ratio",
+  "formula": "YearsWithCurrManager / (YearsAtCompany + 1)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "YearsAtCompany",
+   "YearsWithCurrManager"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "role_tenure_stagnation",
+  "formula": "YearsInCurrentRole / (YearsAtCompany + 1)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "YearsAtCompany",
+   "YearsInCurrentRole"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "commute_overtime_strain",
+  "formula": "(DistanceFromHome >= 15) & (OverTime == \"Yes\")",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "DistanceFromHome",
+   "OverTime"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "income_per_experience_year",
+  "formula": "MonthlyIncome / (TotalWorkingYears + 1)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "MonthlyIncome",
+   "TotalWorkingYears"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "manager_change_disruption",
+  "formula": "(YearsWithCurrManager <= 1) & (YearsAtCompany >= 3)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "YearsAtCompany",
+   "YearsWithCurrManager"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ },
+ {
+  "name": "career_ceiling_junior_tenure",
+  "formula": "(JobLevel <= 2) & (YearsAtCompany >= 5)",
+  "theory": "Not published: the sources cited by the agent were not verified.",
+  "reason": "Not published: free text written by the agent in Indonesian.",
+  "columns_used": [
+   "JobLevel",
+   "YearsAtCompany"
+  ],
+  "uses_group_median": false,
+  "source_status": "unverified",
+  "hc1_decision": "HC1-015 revise"
+ }
+]
